@@ -1,5 +1,0 @@
-node_modules
-.next
-__pycache__
-.git
-sentinel_sessions.db

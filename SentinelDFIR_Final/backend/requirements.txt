@@ -1,7 +1,0 @@
-fastapi
-uvicorn
-langgraph
-langchain-anthropic
-pydantic
-python-dotenv
-psycopg2-binary
